@@ -10,6 +10,7 @@ A simple, responsive to-do list web app built with HTML, CSS, and JavaScript.
 - Clear all completed tasks
 - Automatically save tasks in the browser using `localStorage`
 - Responsive layout for desktop and mobile screens
+- Sticky navigation bar with a live remaining-task count
 - Animated page entry, task additions, completions, and removals
 - Reduced-motion support for users who prefer fewer animations
 

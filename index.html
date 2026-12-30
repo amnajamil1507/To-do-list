@@ -7,6 +7,19 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="navbar-brand" href="#" aria-label="To-Do List home">
+        <span class="brand-mark" aria-hidden="true">✓</span>
+        <span>Todo</span>
+      </a>
+      <div class="navbar-links">
+        <a class="nav-link active" href="#tasks" aria-current="page">
+          Tasks
+          <span class="nav-count" id="nav-count">0</span>
+        </a>
+      </div>
+    </nav>
+
     <main class="app" aria-labelledby="app-title">
       <header class="app-header">
         <div>
@@ -29,7 +42,7 @@
         <button type="submit" aria-label="Add task">Add task</button>
       </form>
 
-      <section class="task-list-section" aria-label="Tasks">
+      <section class="task-list-section" id="tasks" aria-label="Tasks">
         <div class="task-toolbar">
           <p id="task-count">0 tasks</p>
           <button class="clear-button" id="clear-completed" type="button">

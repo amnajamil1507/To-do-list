@@ -6,6 +6,7 @@ const taskCount = document.querySelector("#task-count");
 const clearCompleted = document.querySelector("#clear-completed");
 const emptyState = document.querySelector("#empty-state");
 const today = document.querySelector("#today");
+const navCount = document.querySelector("#nav-count");
 const STORAGE_KEY = "todo-list-tasks";
 
 let tasks = loadTasks();
@@ -81,6 +82,7 @@ function render() {
 function updateSummary() {
   const remaining = tasks.filter((task) => !task.completed).length;
   taskCount.textContent = `${remaining} ${remaining === 1 ? "task" : "tasks"} left`;
+  navCount.textContent = remaining;
   clearCompleted.disabled = !tasks.some((task) => task.completed);
   emptyState.classList.toggle("visible", tasks.length === 0);
 }
